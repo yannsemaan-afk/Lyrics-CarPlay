@@ -15,10 +15,18 @@ targets:
   CarLyrics:
     type: application
     platform: iOS
-    sources: [App, Shared]
+    sources:
+      - CarLyricsApp.swift
+      - ContentView.swift
+      - KeepAlive.swift
+      - LRCLib.swift
+      - LyricsEngine.swift
+      - SpotifyAPI.swift
+      - SpotifyAuth.swift
+      - LyricsAttributes.swift
     scheme: {}
     info:
-      path: App/Info.plist
+      path: AppInfo.plist
       properties:
         CFBundleDisplayName: Car Lyrics
         CFBundleShortVersionString: $(MARKETING_VERSION)
@@ -39,9 +47,11 @@ targets:
   LyricsWidget:
     type: app-extension
     platform: iOS
-    sources: [Widget, Shared]
+    sources:
+      - LyricsLiveActivity.swift
+      - LyricsAttributes.swift
     info:
-      path: Widget/Info.plist
+      path: WidgetInfo.plist
       properties:
         CFBundleDisplayName: Lyrics
         CFBundleShortVersionString: $(MARKETING_VERSION)
